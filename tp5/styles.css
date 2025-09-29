@@ -1,0 +1,167 @@
+body {
+    margin: 0;
+    background-color: lightgreen;
+}
+
+#div1-content-box {
+    width: 400px;
+    height: 200px;
+    padding: 10px;
+    border: 5px solid blue;
+    margin: 10px;
+    box-sizing: content-box;
+    background-color: lightblue;
+    float: left;
+}
+
+#div2-border-box {
+    width: 400px;
+    height: 200px;
+    padding: 10px;
+    border: 5px solid blue;
+    margin: 10px;
+    box-sizing: border-box;
+    background-color: lightblue;
+    float: right;
+}
+
+.Ej2 {
+    margin-top: 300px;
+}
+
+.static {
+    background-color: lightblue;
+    width: 200px;
+    height: 150px;
+    padding: 10px;
+    margin: 10px;
+    border: 5px solid blue;
+    text-align: center;
+    position: static;
+}
+
+.relative {
+    background-color: lightblue;
+    width: 280px;
+    height: 200px;
+    padding: 10px;
+    margin: 10px;
+    border: 5px solid blue;
+    text-align: center;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.absolute {
+    background-color: lightblue;
+    width: 500px;
+    height: 200px;
+    padding: 10px;
+    margin: 10px;
+    border: 5px solid blue;
+    text-align: center;
+    position: absolute;
+    top: 580px;
+    right: 20px;
+}
+
+.fixed {
+    background-color: lightblue;
+    width: 220px;
+    height: 200px;
+    padding: 10px;
+    margin: 10px;
+    border: 5px solid blue;
+    text-align: center;
+    position: fixed;
+    top: 250px;
+    right: 10px;
+}
+
+.Ej3 {
+    margin-top: 90px;
+}
+
+.inline {
+    display: inline;
+    background: lightblue;
+    margin: 10px;
+}
+
+#agregadoinline {
+    background-color: lightblue;
+    margin: 10px;
+    border: 2px solid blue;
+    width: 170px;
+}
+
+.block {
+    display: block;
+    background: lightblue;
+    padding: 10px;
+    margin: 10px;
+}
+
+#agregadoblock {
+    background-color: lightblue;
+    margin: 10px;
+    border: 2px solid blue;
+    width: 170px;
+}
+
+.inlineblock {
+    display: inline-block;
+    background-color: lightblue;
+    width: 200px;
+    height: 50px;
+    margin: 10px;
+    border: 2px solid blue;
+    text-align: center;
+    line-height: 50px;
+}
+
+#agregadoinlineblock {
+    background-color: lightblue;
+    margin: 10px;
+    border: 2px solid blue;
+    width: 170px;
+}
+
+.none {
+    margin-top: 20px;
+    background: lightgray;
+    padding: 10px;
+    display: inline-block;
+}
+
+.esconder {
+    background: red;
+    color: white;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+.none:hover .esconder {
+    display: none;
+}
+
+.Ej4 {
+    margin-top: 50px;
+    margin: 10px;
+}
+
+.antes {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    border: 2px solid blue;
+    width: 320px;
+}
+
+.despues {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 700;
+    background-color: lightblue;
+    border: 2px solid blue;
+    width: 320px;
+}

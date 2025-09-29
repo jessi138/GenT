@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tp Nº5</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="Ej1">
+        <h3>Ejercicio 1</h3>
+        <div id="div1-content-box">
+            <h3>Esta es la caja con "content-box"</h3>
+            <p>En el content-box el width y height miden el contenido. en cambio el padding y el border se suman,
+                así que la "caja" en total es más grande de lo que declaramos.
+            </p>
+        </div>
+
+        <div id="div2-border-box">
+            <h3>Esta es la caja con "border-box"</h3>
+            <p>En el border-box: el width y height incluyen contenido, mas el padding y el border, lo cual hace que
+                aunque pongas padding o border, la caja sigue midiendo exactamente lo mismo que lo que declaramos.
+            </p>
+        </div>
+    </section>
+
+    <section class="Ej2">
+        <h3>Ejercicio 2</h3>
+        <div class="static">
+            <h4>Este es el div con posicionamiento static</h4>
+            <p>
+                Al ultilizar la propiedad position: static, el elemento permanecera en la posición inicial.
+            </p>
+
+        </div>
+
+        <div class="relative">
+            <h4>Este es el div con posicionamiento relative</h4>
+            <p>
+                Al utilizar la propiedad position: relative, los elementos se colocan exactamente igual que en el
+                posicionamiento estático (permanecen en la posición original), pero dependiendo del valor de las 
+                propiedades asignadas como por ej top, variar ligeramente la posición del elemento.
+            </p>
+        </div>
+
+        <div class="absolute">
+            <h4>Este es el div con posicionamiento absolute</h4>
+            <p>
+                Al utilizar la propiedad position: absolute, busca su elemento contenedor padre y verifica si tiene un
+                position: static o no. En el caso de que se trate de un posicionamiento no estático, utilizará este 
+                contenedor de marco de referencia, posicionando nuestro elemento absolute. En el caso de que se trate de 
+                un posicionamiento estático, continuará buscando, ahora con el siguiente contenedor padre, así hasta
+                llegar a uno que no sea estático o al llegar al elemento body, que sería el último y el que utilizaría 
+                como marco de referencia.
+            </p>
+        </div>
+
+        <div class="fixed">
+            <h4>Este es el div con posicionamiento fixed</h4>
+            <p>
+                Cuando utilizamos la propiedad position: fixed, lo que hacemos es fijar dicho elemento en una parte
+                especifica de la pantalla, es decir que aunque deslicemos el elemento siempre se quedara fijo en el lugar.
+            </p>
+        </div>
+    </section>
+
+    <section class="Ej3">
+        <h3>Ejercicio 3</h3>
+        
+        <p class="inline">Este es el primer texto inline</p>
+        <p class="inline">Este es el segundo texto inline</p>
+        <p id="agregadoinline">
+            Podemos notar que el inline lo que hace es alinear en la misma fila los elementos.
+            No se puede modificar el alto y ancho.
+        </p>
+
+        <button class="block">Este es el primer display block</button>
+        <button class="block">Este es el segundo displat block</button>
+        
+        <p id="agregadoblock">Convierte a un elemento en un elemento de bloque, haciendo que ocupe todo el ancho 
+            disponible de su contenedor y se muestre en una nueva línea, apilándose verticalmente con otros elementos de
+            bloque.
+        </p>
+
+        <div class="inlineblock">Esta es la primer inline-block</div>
+        <div class="inlineblock">Esta es la segunda inline-block</div>
+        <p id="agregadoinlineblock">
+            Al igual que el inline se muestran ambos elementos en la misma fila, pero la diferencia es que estos
+            si respetan ancho y alto.
+        </p>
+
+        <div class="none">
+            si pasas el mouse por aca, eso se va a ocular ->
+            <span class="esconder">hola</span>
+        </div>
+    </section>
+
+    <section class="Ej4">
+        <h3>Ejercicio 4</h3>
+        <p class="antes">Este texto usa la fuente por defecto (Arial).</p>
+        <p class="despues">Este texto usa la fuente Roboto Condensed de Google Fonts.</p>
+    </section>
+</body>
+
+</html>
+</body>
+
+</html>
